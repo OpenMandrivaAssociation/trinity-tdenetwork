@@ -37,7 +37,7 @@ Summary:		Trinity Desktop Environment - Network Applications
 Group:			Applications/Internet
 Version:		14.1.6
 Release:		2
-URL:			http://www.trinitydesktop.org/
+URL:			https://www.trinitydesktop.org/
 
 License:	GPLv2+
 
