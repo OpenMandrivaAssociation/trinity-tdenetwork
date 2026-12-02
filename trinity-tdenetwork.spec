@@ -46,6 +46,7 @@ Source0:	https://mirror.ppa.trinitydesktop.org/trinity/releases/R%{version}/main
 Source1:	kppp.pamd
 Source2:	ktalk
 Source3:	trinity-tdenetwork-rpmlintrc
+Patch0:		trinity-tdenetwork-14.1.6-openssl4.patch
 
 BuildSystem:    cmake
 
